@@ -1,0 +1,20 @@
+{
+  "name": "mdit_py_plugins",
+  "package": "mdit-py-plugins",
+  "version": "1.0.0",
+  "title": "مكتبة mdit_py_plugins للغة APL",
+  "description": "مكتبة mdit_py_plugins للغة APL. كلمات عربية للغة APL تلف حزمة mdit_py_plugins.",
+  "entry": "mdit_py_plugins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mdit-py-plugins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mdit_py_plugins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mdit_py_plugins"
+}
